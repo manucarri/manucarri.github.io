@@ -12,6 +12,7 @@ NON_BLOG_PAGES = {
     "condiciones.html", "terms.html",
     "privacidad.html", "privacy.html",
     "clases-padel-valencia.html", "padel-lessons-valencia.html",
+    "team-building-padel-valencia.html", "padel-team-building-valencia.html",
     "404.html", "review-club.html"
 }
 
