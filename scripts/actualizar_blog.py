@@ -152,6 +152,14 @@ def generate_sitemap(all_html_files, posts_by_file):
     today = datetime.utcnow().strftime("%Y-%m-%d")
     urls = []
 
+    # Landings en subcarpeta (URL limpia, sin .html)
+    urls.append(f"""  <url>
+    <loc>{DOMAIN}/preparacion-fisica-padel-valencia/</loc>
+    <lastmod>{today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>""")
+
     # Prioridades SEO
     priority_map = {
         "index.html": ("1.0", "weekly"),
